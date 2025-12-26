@@ -1,0 +1,658 @@
+/* =========================
+   MODERN MINIMAL UI
+   Clean • Glass • Professional
+   ========================= */
+
+/* --------- Variables --------- */
+:root{
+  --primary: #2563eb;
+  --primary-soft: #dbeafe;
+  --bg: #f8fafc;
+  --glass: rgba(255,255,255,.65);
+  --border: rgba(15,23,42,.08);
+  --text: #0f172a;
+  --subtle: #64748b;
+  --radius: 14px;
+  --max-width: 1100px;
+  --fw-normal: 400;
+  --fw-medium: 600;
+  --fw-bold: 700;
+}
+
+/* --------- Base --------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+/* Layout */
+.container {
+  max-width: var(--max-width);
+  margin: auto;
+  padding: 2rem;
+}
+
+/* Links & Buttons */
+a { color: inherit; text-decoration: none; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  padding: .65rem 1.1rem;
+  border-radius: 12px;
+  font-weight: var(--fw-medium);
+  transition: all .2s ease;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 10px 24px rgba(37,99,235,.25);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(37,99,235,.35);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+.btn-outline:hover {
+  background: var(--primary-soft);
+}
+
+/* ===== Header ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: var(--fw-bold);
+  font-size: 1.05rem;
+  color: var(--primary);
+}
+
+/* Nav */
+.nav-list {
+  display:flex;
+  gap:1.2rem;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+
+.nav-link {
+  color: var(--subtle);
+  font-weight: var(--fw-medium);
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+/* ===== Sections ===== */
+.section { padding: 4rem 0; }
+
+.section-title {
+  font-size: 1.6rem;
+  font-weight: var(--fw-bold);
+}
+
+.section-desc {
+  color: var(--subtle);
+  max-width: 600px;
+}
+
+/* ===== Hero ===== */
+.hero {
+  background: linear-gradient(135deg, #eef2ff, #ffffff);
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns: 1fr 380px;
+  gap:2rem;
+  align-items:center;
+}
+
+.hero-title {
+  font-size: 3rem; /* lebih pas */
+  margin: 0;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.hero-title .greeting {
+  color: black;
+}
+
+.hero-title .name {
+  background: linear-gradient(270deg, #2563eb, #3b82f6, #60a5fa, #1e40af);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Responsive untuk layar kecil */
+@media screen and (max-width: 768px) {
+  .hero-title {
+    font-size: 2rem; /* turun biar pas di HP */
+  }
+}
+
+
+/* Animasi gradient */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Responsive untuk layar kecil */
+@media screen and (max-width: 768px) {
+  .hero-title {
+    font-size: 1.5;
+  }
+}
+
+
+/* Keyframes untuk animasi */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.hero-role {
+   font-weight: var(--fw-medium);
+  color: var(--primary); /* atau gradient kalau mau */
+  font-size: 1.2rem; /* default tambah sedikit */
+  color: #2563eb;
+  text-shadow: 1px 1px 6px rgba(37,99,235,0.4);
+}
+
+.hero-desc {
+  color: var(--subtle);
+  margin-bottom: 1.4rem;
+}
+
+/* ===== Profile ===== */
+.profile-photo {
+  width: 280px;              /* tetap sama */
+  height: 280px;             /* sama dengan width → bulat */
+  border-radius: 50%;        /* bulat sempurna */
+  border: 4px solid white;   
+  box-shadow: 0 18px 48px rgba(15,23,42,.15);
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05) rotate(2deg);
+box-shadow: 0 20px 50px rgba(30, 60, 255, 0.5);
+}
+
+
+
+/* ===== About Section ===== */
+.about.section {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(15,23,42,.08);
+  border-radius: 16px;
+  padding: 2rem 4rem; /* padding kiri-kanan lebih luas */
+  width: 90%; /* lebar hampir full */
+  max-width: 1200px; /* optional, tetap ada batas maksimal */
+  margin: 2rem auto; /* center di layar */
+  box-shadow: 0 18px 50px rgba(15,23,42,.1);
+  transition: transform .25s ease, box-shadow .25s ease;
+  border-left: 4px solid #2563eb;
+}
+
+@media screen and (max-width: 768px) {
+  .about.section {
+    padding: 1.5rem 2rem; /* lebih sempit di HP */
+    width: 95%;
+  }
+}
+
+
+.about.section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 60px rgba(37,99,235,.15);
+}
+
+.about .section-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: .5rem;
+}
+
+.about .section-desc {
+  font-size: 1rem;
+  color: #64748b;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+.about .section-desc strong {
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.about.section:hover .section-desc strong {
+  color: #2563eb; /* highlight kata saat hover */
+}
+
+.about .highlight {
+  background: linear-gradient(270deg, #2563eb, #3b82f6, #60a5fa, #1e40af);
+  background-size: 800% 800%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 8s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .about.section {
+    padding: 1.5rem;
+  }
+
+  .about .section-title {
+    font-size: 1.4rem;
+  }
+
+  .about .section-desc {
+    font-size: 0.95rem;
+  }
+}
+/* Flex layout untuk teks dan gambar */
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* jarak antara teks dan gambar */
+  flex-wrap: wrap; /* supaya responsive di mobile */
+}
+
+.about-text {
+  flex: 1; /* teks ambil ruang tersedia */
+}
+
+.about-image {
+  flex: 1; /* gambar ambil ruang tersedia */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+
+/* Responsive: di mobile, gambar di bawah teks */
+@media screen and (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image {
+    margin-top: 2rem;
+  }
+}
+
+
+/* ===== Cards (Glass) ===== */
+/* ===== Skills Grid ===== */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===== Skill Card (Glass) ===== */
+.skill-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  color: #0f172a;
+  padding: 1.2rem;
+  min-height: 150px;
+  box-shadow: 0 14px 36px rgba(15,23,42,.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.2);
+}
+
+/* ===== Skill Header ===== */
+.skill-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.skill-icon {
+  width: 24px;
+  height: 24px;
+  margin-right: 0.6rem;
+}
+
+.skill-name {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+/* ===== Skill Level ===== */
+.skill-level {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* ===== Badge ===== */
+.badge {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge.expert {
+  background: rgba(37, 99, 235, 0.15);
+  color: #2563eb;
+}
+
+.badge.advanced {
+  background: rgba(16, 185, 129, 0.15);
+  color: #059669;
+}
+
+.badge.intermediate {
+  background: rgba(245, 158, 11, 0.15);
+  color: #d97706;
+}
+
+
+@keyframes shine {
+  from { left: -30%; }
+  to { left: 100%; }
+}
+
+
+.skill-card.reveal .progress-bar {
+  width: var(--percent);
+}
+
+/* ===== Progress Label ===== */
+.progress-label {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #0f172a; /* hitam supaya jelas */
+}
+
+/* ===== Section Title ===== */
+.skills .section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: #0f172a; /* hitam */
+  margin-bottom: 2rem;
+}
+
+/* ===== Projects ===== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem; /* jarak antar card */
+  margin-top: 2rem;
+}
+
+
+/* Card */
+.project-card {
+  background: rgba(255,255,255,.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(15,23,42,.08);
+  border-radius: 14px;
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(15,23,42,.12);
+}
+
+/* Thumbnail */
+.project-thumb {
+  height: 180px;
+  border-radius: 12px;
+  margin: -1.2rem -1.2rem 1rem;
+  overflow: hidden; /* biar zoom ga keluar div */
+  background-size: cover;
+  background-position: center;
+
+  /* TRANSITION UNTUK SMOOTH ANIMASI */
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.project-thumb:hover {
+  transform: scale(1.05) rotate(0.5deg); /* zoom + rotasi tipis */
+  box-shadow: 0 15px 40px rgba(37, 99, 235, 0.25); /* shadow biru halus */
+}
+
+
+.project-thumb img {
+  width: 100%;            /* gambar penuh div */
+  height: 100%;           /* ikuti tinggi div */
+  object-fit: cover;      /* pas & proporsional */
+  display: block;         /* hilangkan spasi bawah gambar */
+}
+
+
+
+
+/* Body */
+.project-body {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
+
+.project-body h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.project-body p {
+  margin: 0;
+  font-size: .9rem;
+  color: #64748b;
+}
+
+/* Actions (button) */
+.project-actions {
+  margin-top: auto; /* ⬅ tombol selalu di bawah */
+  display: flex;
+  gap: .6rem;
+}
+
+
+/* ===== Contact ===== */
+/* ===== Contact ===== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.4rem; /* lebih lega */
+}
+
+/* Card */
+.contact-card {
+  background: rgba(255,255,255,.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(15,23,42,.08);
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  transition: all .25s ease;
+}
+
+/* Hover effect */
+.contact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(15,23,42,.12);
+  border-color: rgba(37,99,235,.25);
+}
+
+/* Icon */
+.contact-card i {
+  font-size: 1.4rem;
+  color: var(--primary);
+  background: rgba(37,99,235,.12);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .25s ease;
+}
+
+/* Icon hover */
+.contact-card:hover i {
+  transform: scale(1.1) rotate(-6deg);
+}
+
+/* Text */
+.contact-card span,
+.contact-card p {
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.contact-card small {
+  color: #64748b;
+  font-size: .85rem;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 0; /* Lebih lega */
+  margin-top: 4rem; /* Memberi ruang lebih dari konten atas */
+  color: var(--subtle);
+  font-size: 0.95rem; /* Ukuran font yang lebih profesional */
+  font-family: 'Inter', sans-serif; /* Font modern */
+  background-color: var(--footer-bg, #f9f9f9); /* Tambahkan background ringan */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.8rem; /* Jarak antar elemen */
+}
+
+/* Link di footer */
+.site-footer a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.site-footer a:hover {
+  color: var(--accent); /* Warna saat hover */
+  text-decoration: underline;
+}
+
+/* Copyright atau info tambahan */
+.site-footer small {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+
+/* ===== Reveal ===== */
+.reveal {
+  opacity:0;
+  transform: translateY(14px);
+  transition: all .6s ease;
+}
+
+.reveal.is-visible {
+  opacity:1;
+  transform: translateY(0);
+}
+
+/* ===== Responsive ===== */
+@media (max-width:900px){
+  .hero-grid { grid-template-columns:1fr; text-align:center; }
+  .profile-photo { max-width:260px; border-radius:50%; }
+}
+
+@media (max-width:520px){
+  .hero-title { font-size:1.9rem; }
+  .container { padding:1.2rem; }
+}

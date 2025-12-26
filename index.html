@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zulfan Jaula — Front End Web Developer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <meta name="theme-color" content="#0f9d58">
+</head>
+<body>
+
+  <!-- ======= NAVBAR (Sticky & Responsive) ======= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Zulfan Jaula</a>
+
+      <nav class="nav" id="nav" aria-label="Main Navigation">
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Hamburger -->
+      <button id="navToggle" class="nav-toggle" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======= HERO SECTION ======= -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+
+        <!-- Left: Intro -->
+        <div class="hero-content reveal">
+          <h1 class="hero-title">
+             <span class="greeting">Hi, I'm </span><span class="name">Zulfan jaula W.</span>
+          </h1>
+          <p class="hero-role">Front End Web Developer</p>
+          <p class="hero-desc">
+            I build clean, accessible, and modern user interfaces focused on strong UX and maintainable code.
+            My work emphasizes pixel-perfect HTML/CSS and performant JavaScript.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Right: Profile image -->
+        <div class="hero-image reveal">
+          <!-- Place 'zulfan.jpg' in the same folder as these files -->
+          <img src="zulfan.jpg" alt="Zulfan Jaula — Profile Photo" class="profile-photo" />
+        </div>
+      </div>
+    </section>
+
+   <!-- ======= ABOUT SECTION ======= -->
+<section id="about" class="about section">
+  <div class="about-container">
+    <div class="about-content">
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-desc">
+          💻 I’m <strong>Zulfan Jaula</strong>, a Front-End Web Developer who loves turning ideas into interactive and responsive web experiences.  
+          When I’m not coding, I explore design trends, experiment with animations, and craft digital experiences that feel alive.
+        </p>
+        <p class="section-desc">
+          🎨 My passion is bridging the gap between <span class="highlight">creativity</span> and <span class="highlight">functionality</span>—building websites that are not just beautiful, but intuitive, fast, and user-friendly.
+        </p>
+      </div>
+      <div class="about-image">
+        <img src="pro2.jpg" alt="About Image">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ======= SKILLS SECTION ======= -->
+<section id="skills" class="skills section">
+  <div class="container">
+    <h2 class="section-title reveal">Skills</h2>
+    <p class="section-desc reveal">Proficient in HTML, CSS, and JavaScript for creating responsive and interactive websites.</p> 
+
+    <div class="skills-grid">
+
+      <!-- HTML Skill -->
+      <div class="skill-card reveal">
+        <div class="skill-header">
+          <img src="html5.svg" alt="HTML Icon" class="skill-icon">
+          <h3 class="skill-name">HTML</h3>
+        </div>
+        <div class="skill-level">
+          <span>Semantic & Accessibility</span>
+          <span class="badge expert">Expert</span>
+        </div>
+      </div>
+
+      <!-- CSS Skill -->
+      <div class="skill-card reveal">
+        <div class="skill-header">
+          <img src="css.svg" alt="CSS Icon" class="skill-icon">
+          <h3 class="skill-name">CSS</h3>
+        </div>
+        <div class="skill-level">
+          <span>Flexbox, Grid, Animation</span>
+          <span class="badge advanced">Advanced</span>
+        </div>
+      </div>
+
+      <!-- JavaScript Skill -->
+      <div class="skill-card reveal">
+        <div class="skill-header">
+          <img src="javascript.svg" alt="JS Icon" class="skill-icon">
+          <h3 class="skill-name">JavaScript</h3>
+        </div>
+        <div class="skill-level">
+          <span>DOM, ES6+, basic async</span>
+          <span class="badge advanced">Advanced</span>
+        </div>
+      </div>
+
+      <!-- Responsive Design Skill -->
+      <div class="skill-card reveal">
+        <div class="skill-header">
+          <img src="materialdesignicons.svg" alt="Responsive Icon" class="skill-icon">
+          <h3 class="skill-name">Responsive Design</h3>
+        </div>
+        <div class="skill-level">
+          <span>Mobile-first, media queries</span>
+          <span class="badge expert">Expert</span>
+        </div>
+      </div>
+
+      <!-- UI/UX Skill -->
+      <div class="skill-card reveal">
+        <div class="skill-header">
+          <img src="nuxt.svg" alt="UI/UX Icon" class="skill-icon">
+          <h3 class="skill-name">UI/UX Basics</h3>
+        </div>
+        <div class="skill-level">
+          <span>Layout, hierarchy, usability</span>
+          <span class="badge intermediate">Intermediate</span>
+        </div>
+      </div>
+
+    </div> <!-- END skills-grid -->
+  </div>
+</section>
+
+
+
+
+    <!-- ======= PROJECTS SECTION ======= -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <h2 class="section-title reveal">Projects</h2>
+        <p class="section-desc reveal">Each project showcases my skills in web development and creative problem-solving.</p>
+
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+              <div class="project-thumb">
+                <img src="project1.jpg" alt="Project One Screenshot">
+              </div>
+            <div class="project-body">
+              <h3 class="project-title">Bento UI website</h3>
+              <p class="project-desc">A clean UI component library built with semantic HTML and CSS</p>
+              <div class="project-actions">
+                <a href="https://zulfanbentoproject.vercel.app/" class="btn btn-outline small" target="_blank" rel="noopener">Live Demo</a>
+                <a href="https://zulfanbentoproject.vercel.app/" class="btn btn-primary small" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+                <img src="project2.jpg" alt="Project One Screenshot">
+              </div>
+            <div class="project-body">
+              <h3 class="project-title">React website</h3>
+              <p class="project-desc">Responsive landing page with modern layout and animations</p>
+              <div class="project-actions">
+                <a href="https://personal-website-react-jo-hoop-671z.vercel.app/" class="btn btn-outline small" target="_blank" rel="noopener">Live Demo</a>
+                <a href="https://personal-website-react-jo-hoop-671z.vercel.app/" class="btn btn-primary small" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-thumb">
+                <img src="project3.jpg" alt="Project One Screenshot">
+              </div>
+            <div class="project-body">
+              <h3 class="project-title">Portofolio website</h3>
+              <p class="project-desc">Interactive portofolio with accessible components and progressive enhancement</p>
+              <div class="project-actions">
+                <a href="https://zulfanjoulaportofolio.vercel.app/" class="btn btn-outline small" target="_blank" rel="noopener">Live Demo</a>
+                <a href="https://zulfanjoulaportofolio.vercel.app/" class="btn btn-primary small" target="_blank" rel="noopener">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= CONTACT SECTION ======= -->
+    <section id="contact" class="contact section">
+      <div class="container reveal">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-desc">Let's connect — I'm open to collaboration and new opportunities.</p>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="https://www.linkedin.com/in/zulfan-joula-62b16a386/" target="_blank" rel="noopener">
+            <i class="fab fa-linkedin fa-2x"></i>
+            <div>
+              <h4>LinkedIn</h4>
+              <p>linkedin.com/in/zulfan-joula</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="https://github.com/zulfanjoula" target="_blank" rel="noopener">
+            <i class="fab fa-github fa-2x"></i>
+            <div>
+              <h4>GitHub</h4>
+              <p>github.com/zulfanjoula</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="mailto:zulfanjoula5@gmail.com" target="_blank" rel="noopener">
+            <i class="fas fa-envelope fa-2x"></i>
+            <div>
+              <h4>Email</h4>
+              <p>zulfanjoula5@gmail.com</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Zulfan Jaula All Rights Reserved</p>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/zulfan-joula-62b16a386/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/zulfanjoula" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:zulfanjoula5@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
